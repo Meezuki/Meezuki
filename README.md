@@ -23,7 +23,7 @@ I'm **Marco Oden Leo**, a Computer Science student at **Bina Nusantara Universit
           </picture>
         </a>
       </p>
-      <h3><a href="https://bfess.id">bfess.id</a> &nbsp;<sub><code>🔒 Private Repo</code></sub></h3>
+      <h3><a href="https://bfess.id">bfess.id</a></h3>
       <p><sub><b>Live Campus Platform · 4,000+ IG Followers · Active Users</b></sub></p>
       <p>Anonymous campus menfess &amp; community promotion board actively used by students—featuring selectable hand-drawn card themes, Cloudflare Turnstile &amp; Postgres anti-spam, 1-click Meta Graph API Instagram publishing, and Midtrans Snap monetization.</p>
       <p>
