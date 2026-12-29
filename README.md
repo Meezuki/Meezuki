@@ -4,7 +4,7 @@
 
 # Hi there, I'm Marco Oden Leo 👋
 
-I'm **Marco Oden Leo**, a Computer Science student at **Bina Nusantara University** and a Mentor at **Bina Nusantara Computer Club (BNCC)**. I enjoy building practical, shipped software across **full-stack web**, **on-device AI/ML**, and **mobile/desktop** systems—from campus platforms used by thousands to low-latency speech models and Android analytics tools.
+I'm **Marco Oden Leo**, a **Computer Science student** at Bina Nusantara University and a **Mentor** at Bina Nusantara Computer Club (BNCC). I like **automating repetitive work** and **building practical tools** that people can use.
 
 [![Interactive Portfolio](https://img.shields.io/badge/Interactive_Portfolio-marcoodenleo.pages.dev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://marcoodenleo.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marco-leo-8a0183326/)
