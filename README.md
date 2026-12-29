@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/header-comet.webp" alt="Your Name Comet Header" width="100%" />
+</p>
+
 # Hi there, I'm Marco Oden Leo 👋
 
 I'm **Marco Oden Leo**, a Computer Science student at **Bina Nusantara University** and a Mentor at **Bina Nusantara Computer Club (BNCC)**. I enjoy building practical, shipped software across **full-stack web**, **on-device AI/ML**, and **mobile/desktop** systems—from campus platforms used by thousands to low-latency speech models and Android analytics tools.
